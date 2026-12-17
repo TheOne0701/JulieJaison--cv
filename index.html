@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mary Julie Jaison</title>
-<meta name="claude:search" content="An animated professional portfolio website for a school administration professional with nearly 30 years of experience. Deep plum, blush and rose palette with wavy section edges; morphing shapes and floating school paperwork in the hero, a statement that lights up word by word on scroll, a career section that scrolls sideways, achievement rows that fill on hover, skill groups, an education timeline and a contact section. A lively resume or CV site.">
+<meta name="claude:search" content="An animated professional portfolio website for a school administration professional with over 20 years of experience. Deep plum, blush and rose palette with wavy section edges; morphing shapes and floating school paperwork in the hero, a statement that lights up word by word on scroll, a career section that scrolls sideways, achievement rows that fill on hover, skill groups, an education timeline and a contact section. A lively resume or CV site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
@@ -127,7 +127,7 @@ nav.solid .scroll a.act{color:var(--rose-ink)}
       <div class="hi fade">School administration professional</div>
       <h1><span class="w"><span style="--d:.05s">Mary</span></span> <span class="w"><span style="--d:.15s">Julie</span></span><br><span class="w"><span style="--d:.27s"><em>Jaison</em></span></span></h1>
       <div class="rot fade">Experienced in <b id="rot">admissions</b></div>
-      <p class="fade">Nearly 30 years in school offices in Thane and Mulund, handling admissions, ICSE and ISC examinations, purchasing and confidential records for Principals, teachers, students and parents.</p>
+      <p class="fade">Over 20 years in school offices in Thane and Mulund, handling admissions, ICSE and ISC examinations, purchasing and confidential records for Principals, teachers, students and parents.</p>
       <div class="cta fade"><a class="btn p mag" href="#contact">Get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn mag" href="#career">See the journey</a></div>
     </div>
     <div class="scene fade" id="scene" aria-hidden="true">
@@ -163,7 +163,7 @@ nav.solid .scroll a.act{color:var(--rose-ink)}
     <div class="rv"><p>She has been personal assistant to the Principal at two schools and executive assistant to a Chief Operating Officer. Today she runs admissions at Hiranandani Foundation School, handles purchasing and vendor coordination, coordinates six school committees and plans internal safety audits.</p>
     <p>She moved the ICSE and ISC admission process from offline to online, and as the Principal's PA independently coordinated the school's ICSE and ISC examinations, including custody of question papers.</p></div>
     <div class="nums rv" style="--d:.12s">
-      <div><b data-n="30" data-pre="~">~30</b><small>years of experience</small></div>
+      <div><b data-n="20" data-post="+">20+</b><small>years of experience</small></div>
       <div><b data-n="13">13</b><small>years as PA to a Principal</small></div>
       <div><b data-n="6">6</b><small>school committees coordinated</small></div>
       <div><b data-n="4">4</b><small>languages spoken</small></div>
@@ -237,7 +237,7 @@ nav.solid .scroll a.act{color:var(--rose-ink)}
 @media(max-width:760px){.rows{grid-template-columns:1fr}.row .ic{width:44px;height:44px}.row{grid-template-columns:44px minmax(0,1fr)}}
 </style>
 <section class="band" id="achievements"><div class="wrap">
-  <div class="rv"><span class="kick">Highlights</span><h2>Key achievements across three decades</h2></div>
+  <div class="rv"><span class="kick">Highlights</span><h2>Key achievements across two decades</h2></div>
   <div class="rows" id="rows"></div>
 </div>
 <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#5c2a57" d="M0,30 C220,80 500,20 760,50 C1020,80 1240,10 1440,50 L1440,90 L0,90 Z"/></svg>
@@ -398,7 +398,7 @@ const wds=$$('#say .wd');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
 $$('.rv,#tl').forEach(el=>io.observe(el));
 /* counters */
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||calm)return;cio.unobserve(e.target);const b=e.target,n=+b.dataset.n,pre=b.dataset.pre||'',t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1500);b.textContent=pre+Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||calm)return;cio.unobserve(e.target);const b=e.target,n=+b.dataset.n,pre=b.dataset.pre||'',post=b.dataset.post||'',t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1500);b.textContent=pre+Math.round(n*(1-(1-k)**3))+post;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});
 $$('[data-n]').forEach(b=>cio.observe(b));
 /* rotating word */
 const words=["admissions","examinations","executive support","procurement","safety audits","parent relations"];let wi=0;const rot=$('#rot');
