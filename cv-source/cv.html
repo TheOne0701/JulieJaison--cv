@@ -2,186 +2,170 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Mary Julie Jaison CV</title>
+<title>Mary Julie Jaison – CV</title>
+<meta name="author" content="Mary Julie Jaison">
 <style>
-@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-500-normal.woff2);font-weight:500}
 @font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-600-normal.woff2);font-weight:600}
-@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-700-normal.woff2);font-weight:700}
 @font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-500-italic.woff2);font-weight:500;font-style:italic}
 @font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-400-normal.woff2);font-weight:400}
 @font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
 @font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
-@page{size:A4;margin:12mm 0 11mm}@page:first{margin-top:0}
-:root{--plum:#3d1a3b;--plum2:#5c2a57;--blush:#f7dcdc;--blush2:#fcefee;--rose:#d9396f;--rose2:#ff86ab;--ink:#2a1029;--mute:#6b4767;--rose-ink:#b8285a}
+@page{size:A4;margin:10mm 0 8mm}
+@page:first{margin-top:0}
+:root{--plum:#3d1a3b;--plum2:#5c2a57;--blush:#f7dcdc;--blush2:#fcefee;--rose:#d9396f;--rose2:#ff86ab;--ink:#2a1029;--mute:#62405e;--rose-ink:#b8285a}
 *{box-sizing:border-box}
 html,body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{font:8.9pt/1.34 "DM Sans",sans-serif;color:var(--ink);width:210mm}
-h1,h2,h3{margin:0;font-family:Fraunces,serif;font-weight:600}
-header{background:var(--plum);color:var(--blush2);padding:10mm 14mm 8mm;position:relative;overflow:hidden}
-header::before{content:"";position:absolute;width:78mm;height:78mm;border-radius:42% 58% 63% 37%/45% 40% 60% 55%;background:var(--plum2);right:-16mm;top:-30mm}
-header::after{content:"";position:absolute;width:24mm;height:24mm;border-radius:60% 40% 35% 65%/55% 60% 40% 45%;background:var(--rose);right:40mm;bottom:-11mm;opacity:.9}
-header>*{position:relative;z-index:1}
-.role{font:700 8.6pt "DM Sans";color:var(--rose2);margin-bottom:2.5mm}
-h1{font-size:30pt;line-height:.95;letter-spacing:-.02em;color:var(--blush2)}
-h1 em{font-style:italic;font-weight:500;color:var(--blush)}
-.ct{display:flex;gap:7mm;margin-top:4mm;font-size:9.4pt;color:#f1dceb}
-.ct span{display:flex;align-items:center;gap:2mm}
-.ct i{width:5.4mm;height:5.4mm;border-radius:50%;background:var(--rose2);display:grid;place-items:center;flex:none}
-.ct svg{width:3mm;height:3mm}
-.wave{display:block;width:100%;height:7mm;margin-top:-1px;background:var(--plum)}
-.grid{display:grid;grid-template-columns:64mm 1fr}
-aside{background:var(--blush2);padding:7mm 7mm 4mm 14mm;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-main{padding:7mm 14mm 4mm 9mm;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-h2{font-size:13pt;color:var(--plum);margin:0 0 2.5mm;display:flex;align-items:center;gap:2.5mm;break-after:avoid}
-h2::after{content:"";flex:1;height:.6mm;background:linear-gradient(90deg,var(--rose) 0 9mm,#ecd3d6 9mm)}
-section{margin-bottom:4.2mm}
-aside section{margin-bottom:5.5mm}
-p{margin:0 0 2mm}
-.lead{font-size:9.4pt}
-ul{margin:0;padding:0;list-style:none}
-li{position:relative;padding-left:4mm;margin-bottom:.8mm;break-inside:avoid}
-li::before{content:"";position:absolute;left:0;top:1.6mm;width:1.6mm;height:1.6mm;border-radius:50%;background:var(--rose)}
-aside li{font-size:8.5pt;margin-bottom:1mm}
-.job{margin-bottom:3mm}
-.jh,.sc{break-after:avoid}
-.job.long{break-inside:auto}
-.jh{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
-.job h3{font-size:11pt;color:var(--ink)}
-.dt{font-weight:700;font-size:8.4pt;color:var(--rose-ink);white-space:nowrap}
-.sc{color:var(--mute);font-size:8.8pt;margin:.2mm 0 1.2mm}
-.now{display:inline-block;font:700 7pt "DM Sans";background:var(--rose);color:#fff;border-radius:9px;padding:.3mm 2mm;margin-left:1.5mm;vertical-align:1px}
-.ach{display:grid;grid-template-columns:1fr 1fr;gap:2mm 5mm}
-.ach div{break-inside:avoid;padding-left:3mm;border-left:.7mm solid var(--rose)}
-.ach b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:9.8pt;color:var(--plum)}
-.ach span{font-size:8.9pt;color:#4d2d4a}
-.ed div{margin-bottom:2.2mm;break-inside:avoid}
-.ed b{display:block;font-size:9pt}
-.ed small{display:block;color:var(--mute);font-size:8.4pt}
-.two{columns:2;column-gap:6mm}
-.lang{display:flex;flex-wrap:wrap;gap:1.6mm}
-.lang span{border:.35mm solid var(--plum);border-radius:9px;padding:.5mm 2.6mm;font-size:8.6pt;font-weight:500}
-.ref{font-size:8.8pt;color:var(--mute);font-style:italic}
-.chip{background:var(--plum);color:var(--blush2);border-radius:3mm;padding:3.5mm 4mm}
-.chip h2{color:var(--rose2)}
-.chip h2::after{background:linear-gradient(90deg,var(--rose2) 0 9mm,rgba(255,255,255,.2) 9mm)}
-.chip.ed small{color:#e2c6dc}
+body{font:8.9pt/1.3 "DM Sans",Arial,sans-serif;color:var(--ink);width:210mm;font-variant-ligatures:none}
+h1,h2,h3{margin:0;font-family:Fraunces,Georgia,serif;font-weight:600}
+header{background:radial-gradient(circle at 97% 112%,#d9396f 0 9mm,transparent 9.15mm),radial-gradient(ellipse 44mm 40mm at 90% -8%,#5c2a57 0 100%,transparent calc(100% + .3mm)),#3d1a3b;color:var(--blush2);padding:8mm 16mm 6.5mm}
+h1{font-size:28pt;line-height:1;letter-spacing:-.01em;color:#fff}
+.role{font:700 10pt "DM Sans";color:var(--rose2);margin:2mm 0 3.5mm}
+.ct{margin:0;font-size:9.2pt;color:#f1dceb}
+.ct b{color:#fff;font-weight:700}
+.ct .sep{color:var(--rose2);padding:0 2mm}
+main{padding:5mm 16mm 0}
+section{margin-bottom:3.6mm}
+h2{font-size:12pt;color:var(--plum);margin:0 0 2mm;padding-bottom:1.6mm;background:linear-gradient(var(--rose),var(--rose)) left bottom/12mm .5mm no-repeat,linear-gradient(#ecd3d6,#ecd3d6) left bottom/100% .5mm no-repeat;break-after:avoid}
+p{margin:0 0 1.5mm}
+ul{margin:0;padding:0 0 0 4.2mm}
+li{margin-bottom:.35mm;break-inside:avoid}
+li::marker{color:var(--rose);font-size:1.05em}
+.inline{padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:1.1mm 1.3mm}
+.inline li{margin:0;background:var(--blush2);border:.3mm solid #f0d3d8;border-radius:2.5mm;padding:.2mm 2.2mm;font-size:8.5pt}
+.job{margin-bottom:2.6mm}
+.job h3{font-size:10.6pt;color:var(--ink);break-after:avoid}
+.job .at{font-size:9pt;color:var(--mute);margin:.3mm 0 1.2mm;break-after:avoid}
+.job .at b{color:var(--rose-ink);font-weight:700}
+.ed p{margin:0 0 1.1mm}
+.cols{columns:2;column-gap:10mm}
+.ref{color:var(--mute);font-style:italic;margin:0}
 </style>
 </head>
 <body>
 <header>
-  <div class="role">School Administration Professional</div>
-  <h1>Mary Julie <em>Jaison</em></h1>
-  <div class="ct">
-    <span><i><svg viewBox="0 0 24 24" fill="none" stroke="#3d1a3b" stroke-width="2.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>+91 98929 46460</span>
-    <span><i><svg viewBox="0 0 24 24" fill="none" stroke="#3d1a3b" stroke-width="2.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i>juliejaison1974@gmail.com</span>
-    <span><i><svg viewBox="0 0 24 24" fill="none" stroke="#3d1a3b" stroke-width="2.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>theone0701.github.io/JulieJaison--cv</span>
-  </div>
+  <h1>Mary Julie Jaison</h1>
+  <p class="role">School Administration Professional</p>
+  <p class="ct"><b>Phone:</b> +91 98929 46460<span class="sep">|</span><b>Email:</b> juliejaison1974@gmail.com<span class="sep">|</span><b>Portfolio:</b> theone0701.github.io/JulieJaison--cv</p>
 </header>
-<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" style="background:none"><path fill="#3d1a3b" d="M0,0 L1440,0 L1440,20 C1200,55 960,10 720,30 C480,50 240,5 0,35 Z"/></svg>
 
-<div class="grid">
-<aside>
-  <section><h2>Core competencies</h2><ul>
+<main>
+<section>
+  <h2>Professional Summary</h2>
+  <p>Highly organised, proactive and dependable school administration professional with over 20 years of experience supporting Principals, senior leadership, teachers, students and parents in reputed educational institutions. Expertise in school administration, admissions management, examination coordination, executive assistance, procurement, vendor management, committee coordination and stakeholder relations.</p>
+  <p>Recognised for strong organisational skills, discretion in handling confidential information, effective communication and the ability to manage multiple responsibilities independently. Experienced in moving admission processes from offline to online systems, coordinating school-wide initiatives and keeping day-to-day administration running smoothly.</p>
+</section>
+
+<section>
+  <h2>Core Competencies</h2>
+  <ul class="inline">
     <li>School Administration &amp; Office Management</li>
     <li>ICSE &amp; ISC Examination Coordination</li>
-    <li>Executive &amp; Secretarial Support to the Principals</li>
+    <li>Executive &amp; Secretarial Support to Principals</li>
     <li>Procurement &amp; Purchase Management</li>
     <li>Vendor Coordination &amp; ID Card Management</li>
     <li>School Safety Audits &amp; Committee Coordination</li>
-    <li>Admissions and Parent Relations</li>
-    <li>School ERP and Database Management</li>
+    <li>Admissions &amp; Parent Relations</li>
+    <li>School ERP &amp; Database Management</li>
     <li>Confidential Record Keeping</li>
     <li>Correspondence, Reports &amp; Documentation</li>
-    <li>Event and Academic Calendar Planning</li>
-    <li>School Circulars, Calendars &amp; Brochure Making</li>
+    <li>Event &amp; Academic Calendar Planning</li>
+    <li>School Circulars, Calendars &amp; Brochures</li>
     <li>Front Office Operations &amp; Staff Coordination</li>
     <li>PTA Coordination &amp; Stakeholder Communication</li>
-  </ul></section>
-  <section class="ed"><h2>Education</h2>
-    <div><b>Bachelor of Commerce (B.Com)</b><small>Undergraduate studies</small></div>
-    <div><b>Personal Secretaries Diploma Course</b><small>Davar's College of Commerce, 1996</small></div>
-    <div><b>Telephone-cum-Receptionist Course</b><small>Little Angels Training Institute, 1994</small></div>
-    <div><b>Typing Certificate, 30/40 WPM</b><small>Department of Education, Nov 1990 / Oct 1991</small></div>
-  </section>
-  <section class="ed chip"><h2>Awards</h2>
-    <div><b>Best Stenographer</b><small>Davar's College of Commerce</small></div>
-    <div style="margin:0"><b>Certificate of Merit</b><small>Godrej National Speed Typing Championship, 1996</small></div>
-  </section>
-  <section><h2>Languages</h2><div class="lang"><span>English</span><span>Hindi</span><span>Marathi</span><span>Malayalam</span></div></section>
-  <section><h2>Key strengths</h2><ul>
-    <li>Strong organisational, multitasking and time-management skills</li>
-    <li>Works independently and prioritises competing responsibilities</li>
-    <li>Excellent interpersonal and stakeholder-management abilities</li>
-    <li>Professional communication and correspondence skills</li>
-    <li>High standards of confidentiality, integrity and discretion</li>
-    <li>Proactive problem-solving and decision-making</li>
-    <li>Dependable, adaptable and service-oriented</li>
-    <li>Effective in a fast-paced educational environment</li>
-  </ul></section>
+  </ul>
+</section>
+
+<section>
+  <h2>Professional Experience</h2>
+  <div class="job"><h3>Office Assistant</h3><p class="at">Hiranandani Foundation School, Thane | <b>January 2022 – Present</b></p><ul>
+    <li>Manage the admission process, drawing on five years of admissions experience and supporting the efficient handling of admission-related activities.</li>
+    <li>Coordinate with external vendors for the printing and distribution of staff and student identity cards.</li>
+    <li>Handle purchase-related activities and coordinate with vendors to meet the school's operational requirements.</li>
+    <li>Conceptualised and developed the school brochure to support institutional communication and presentation.</li>
+    <li>Coordinate and support school committees including Transport, Canteen, Student Safety, School Safety Audit, Vishakha and Sakhi Savitri.</li>
+    <li>Plan and coordinate internal school safety audit activities to support safety standards and compliance.</li>
+    <li>Maintain effective communication and professional working relationships with parents, students, teachers, administrative staff and management.</li>
+    <li>Assist with documentation, records, correspondence and other administrative responsibilities to ensure smooth office operations.</li>
+  </ul></div>
+  <div class="job"><h3>Office Executive</h3><p class="at">Sri Sri Ravishankar Vidya Mandir, Mulund | <b>October 2021 – December 2021</b></p><ul>
+    <li>Supported day-to-day school office operations and administrative activities.</li>
+    <li>Assisted with correspondence, documentation, record maintenance and coordination with staff and parents.</li>
+    <li>Ensured timely completion of assigned administrative responsibilities.</li>
+  </ul></div>
+  <div class="job"><h3>Executive Assistant to the Chief Operating Officer</h3><p class="at">Rainbow International School, Brahmand, Thane | <b>April 2019 – August 2019</b></p><ul>
+    <li>Provided executive and administrative support to the Chief Operating Officer.</li>
+    <li>Coordinated schedules, correspondence, meetings and administrative documentation.</li>
+    <li>Facilitated communication and coordination between management and relevant departments.</li>
+    <li>Handled sensitive information with professionalism and discretion.</li>
+  </ul></div>
+  <div class="job"><h3>Personal Assistant to the Principal</h3><p class="at">Hiranandani Foundation School, Thane | <b>July 2003 – October 2016</b></p><ul>
+    <li>Provided comprehensive secretarial and administrative support to the Principal and Administrative Assistants.</li>
+    <li>Independently managed the conduct and coordination of ICSE and ISC examinations, including examination documentation and the secure custody of question papers.</li>
+    <li>Handled confidential records, official correspondence, filing and travel arrangements for the Principal.</li>
+    <li>Assisted in planning the school calendar, circulars, reports and other official documents.</li>
+    <li>Managed front office responsibilities, telephone calls, emails and parent enquiries while maintaining professional stakeholder relationships.</li>
+    <li>Prepared proxy arrangements and supported daily administrative requirements.</li>
+    <li>Responsible for the execution of workshops for students, teachers, parents and administrative staff.</li>
+    <li>Coordinated Parent-Teacher Association activities, school book exhibitions and Principals' Meets.</li>
+    <li>Maintained teacher databases, staff and student records and confidential files in accordance with established procedures.</li>
+    <li>Contributed as a team member towards achieving and maintaining NABET accreditation for the school.</li>
+    <li>Assisted in planning meetings, conferences and special events to ensure efficient execution.</li>
+  </ul></div>
+  <div class="job"><h3>Personal Assistant to the Principal</h3><p class="at">Smt. Sulochanadevi Singhania School, Thane | <b>June 1996 – March 2001</b></p><ul>
+    <li>Provided secretarial and administrative assistance to the Principal.</li>
+    <li>Managed correspondence, documentation, filing and routine office operations.</li>
+    <li>Coordinated appointments, meetings, telephone calls and communication with staff and parents.</li>
+    <li>Maintained records and assisted with the preparation of reports and official documents.</li>
+    <li>Supported the smooth functioning of the Principal's office through efficient organisation and follow-up.</li>
+  </ul></div>
+</section>
+
+<section>
+  <h2>Key Achievements</h2>
+  <ul>
+    <li><b>Digital Transformation:</b> Transitioned the ICSE and ISC admission process from offline to online mode.</li>
+    <li><b>Examination Management:</b> Independently coordinated the conduct of ICSE and ISC examinations.</li>
+    <li><b>Institutional Communication:</b> Conceptualised and created the school brochure.</li>
+    <li><b>School Safety Initiatives:</b> Planned and supported internal safety audit activities and coordinated multiple school committees.</li>
+    <li><b>Operational Coordination:</b> Coordinated staff and student ID card printing and distribution.</li>
+    <li><b>Administrative Efficiency:</b> Improved office organisation through systematic filing, documentation, database maintenance and reporting.</li>
+    <li><b>Professional Recognition:</b> Awarded Best Stenographer at Davar's College of Commerce.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Key Strengths</h2>
+  <ul class="cols">
+    <li>Strong organisational, multitasking and time-management skills.</li>
+    <li>Ability to work independently and prioritise competing responsibilities.</li>
+    <li>Excellent interpersonal and stakeholder-management abilities.</li>
+    <li>Professional communication and correspondence skills.</li>
+    <li>High standards of confidentiality, integrity and discretion.</li>
+    <li>Proactive problem-solving and decision-making.</li>
+    <li>Dependable, adaptable, service-oriented and committed to excellence.</li>
+    <li>Ability to work effectively in a fast-paced educational environment.</li>
+  </ul>
+</section>
+
+<section class="ed">
+  <h2>Education &amp; Professional Qualifications</h2>
+  <p><b>Bachelor of Commerce (B.Com)</b> – Undergraduate studies</p>
+  <p><b>Personal Secretaries Diploma Course</b> – Davar's College of Commerce, 1996</p>
+  <p><b>Telephone-cum-Receptionist Course</b> – Little Angels Training Institute, 1994</p>
+  <p><b>Typing Certificate (30/40 WPM)</b> – Department of Education, November 1990 / October 1991</p>
+</section>
+
+<section class="ed">
+  <h2>Awards &amp; Recognition</h2>
+  <p><b>Best Stenographer</b> – Davar's College of Commerce</p>
+  <p><b>Certificate of Merit</b> – Godrej National Speed Typing Championship, 1996</p>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <p>English, Hindi, Marathi, Malayalam</p>
   <p class="ref">References available upon request.</p>
-</aside>
-
-<main>
-  <section><h2>Professional profile</h2>
-    <p class="lead">Highly organised, proactive and dependable school administration professional with over 20 years of experience supporting Principals, senior leadership, teachers, students and parents in reputed educational institutions. Expertise in school administration, admissions management, examination coordination, executive assistance, procurement, vendor management, committee coordination and stakeholder relations.</p>
-    <p>Recognised for strong organisational skills, discretion in handling confidential information, effective communication and the ability to manage multiple responsibilities independently. Experienced in moving admission processes from offline to online systems, coordinating school-wide initiatives and keeping day-to-day administration running smoothly.</p>
-  </section>
-
-  <section><h2>Professional experience</h2>
-    <div class="job"><div class="jh"><h3>Office Assistant<span class="now">Current</span></h3><span class="dt">Jan 2022 – Present</span></div><div class="sc">Hiranandani Foundation School, Thane</div><ul>
-      <li>Manage the admission process, drawing on five years of admissions experience and supporting the efficient handling of admission-related activities.</li>
-      <li>Coordinate with external vendors for the printing and distribution of staff and student identity cards.</li>
-      <li>Handle purchase-related activities and coordinate with vendors to meet the school's operational requirements.</li>
-      <li>Conceptualised and developed the school brochure to support institutional communication and presentation.</li>
-      <li>Coordinate and support school committees including Transport, Canteen, Student Safety, School Safety Audit, Vishakha and Sakhi Savitri.</li>
-      <li>Plan and coordinate internal school safety audit activities to support safety standards and compliance.</li>
-      <li>Maintain effective communication and professional working relationships with parents, students, teachers, administrative staff and management.</li>
-      <li>Assist with documentation, records, correspondence and other administrative responsibilities to ensure smooth office operations.</li>
-    </ul></div>
-    <div class="job"><div class="jh"><h3>Office Executive</h3><span class="dt">Oct 2021 – Dec 2021</span></div><div class="sc">Sri Sri Ravishankar Vidya Mandir, Mulund</div><ul>
-      <li>Supported day-to-day school office operations and administrative activities.</li>
-      <li>Assisted with correspondence, documentation, record maintenance and coordination with staff and parents.</li>
-      <li>Ensured timely completion of assigned administrative responsibilities.</li>
-    </ul></div>
-    <div class="job"><div class="jh"><h3>Executive Assistant to the Chief Operating Officer</h3><span class="dt">Apr 2019 – Aug 2019</span></div><div class="sc">Rainbow International School, Brahmand, Thane</div><ul>
-      <li>Provided executive and administrative support to the Chief Operating Officer.</li>
-      <li>Coordinated schedules, correspondence, meetings and administrative documentation.</li>
-      <li>Facilitated communication and coordination between management and relevant departments.</li>
-      <li>Handled sensitive information with professionalism and discretion.</li>
-    </ul></div>
-    <div class="job long"><div class="jh"><h3>Personal Assistant to the Principal</h3><span class="dt">Jul 2003 – Oct 2016</span></div><div class="sc">Hiranandani Foundation School, Thane</div><ul>
-      <li>Provided comprehensive secretarial and administrative support to the Principal and Administrative Assistants.</li>
-      <li>Independently managed the conduct and coordination of ICSE and ISC examinations, including examination documentation and the secure custody of question papers.</li>
-      <li>Handled confidential records, official correspondence, filing and travel arrangements for the Principal.</li>
-      <li>Assisted in planning the school calendar, circulars, reports and other official documents.</li>
-      <li>Managed front office responsibilities, telephone calls, emails and parent enquiries while maintaining professional stakeholder relationships.</li>
-      <li>Prepared proxy arrangements and supported daily administrative requirements.</li>
-      <li>Responsible for the execution of workshops for students, teachers, parents and administrative staff.</li>
-      <li>Coordinated Parent-Teacher Association activities, school book exhibitions and Principals' Meets.</li>
-      <li>Maintained teacher databases, staff and student records and confidential files in accordance with established procedures.</li>
-      <li>Contributed as a team member towards achieving and maintaining NABET accreditation for the school.</li>
-      <li>Assisted in planning meetings, conferences and special events to ensure efficient execution.</li>
-    </ul></div>
-    <div class="job"><div class="jh"><h3>Personal Assistant to the Principal</h3><span class="dt">Jun 1996 – Mar 2001</span></div><div class="sc">Smt. Sulochanadevi Singhania School, Thane</div><ul>
-      <li>Provided secretarial and administrative assistance to the Principal.</li>
-      <li>Managed correspondence, documentation, filing and routine office operations.</li>
-      <li>Coordinated appointments, meetings, telephone calls and communication with staff and parents.</li>
-      <li>Maintained records and assisted with the preparation of reports and official documents.</li>
-      <li>Supported the smooth functioning of the Principal's office through efficient organisation and follow-up.</li>
-    </ul></div>
-  </section>
-
-  <section><h2>Key achievements</h2><div class="ach">
-    <div><b>Digital transformation</b><span>Moved the ICSE and ISC admission process from offline to online.</span></div>
-    <div><b>Examination management</b><span>Independently coordinated the conduct of ICSE and ISC examinations.</span></div>
-    <div><b>Institutional communication</b><span>Conceptualised and created the school brochure.</span></div>
-    <div><b>School safety</b><span>Planned internal safety audits and coordinated multiple school committees.</span></div>
-    <div><b>Operational coordination</b><span>Coordinated staff and student ID card printing and distribution.</span></div>
-    <div><b>Administrative efficiency</b><span>Improved office organisation through systematic filing, databases and reporting.</span></div>
-    <div><b>NABET accreditation</b><span>Team member in achieving and maintaining NABET accreditation.</span></div>
-    <div><b>Professional recognition</b><span>Awarded Best Stenographer at Davar's College of Commerce.</span></div>
-  </div></section>
+</section>
 </main>
-</div>
 </body>
 </html>
