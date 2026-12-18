@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Mary Julie Jaison · School Administration Professional">
 <meta name="twitter:description" content="Mary Julie Jaison — school administration professional with over 20 years in schools across Thane and Mulund. Admissions, ICSE &amp; ISC examinations, purchasing and executive support to Principals.">
-<meta name="claude:search" content="An animated professional portfolio website for a school administration professional with over 20 years of experience. Deep plum, blush and rose palette with wavy section edges; morphing shapes and floating school paperwork in the hero, a statement that lights up word by word on scroll, a career section that scrolls sideways, achievement rows that fill on hover, skill groups, an education timeline and a contact section. A lively resume or CV site.">
+<meta name="claude:search" content="An animated professional portfolio website for a school administration professional with over 20 years of experience. Deep plum, blush and rose palette with wavy section edges; morphing shapes and floating school paperwork in the hero, a statement that lights up word by word on scroll, a career section that scrolls sideways, achievement rows that fill on hover, skill groups, an education timeline, a CV download section with page previews and a contact section. A lively resume or CV site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
@@ -74,7 +74,7 @@ nav.solid .scroll a.act{color:var(--rose-ink)}
 
 </style>
 <div id="prog"></div>
-<nav id="nav"><div class="in"><a class="logo" href="#top">MJ<i>.</i></a><button class="mb" id="mb" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button><div class="scroll" id="menu"><a href="#about">About</a><a href="#career">Career</a><a href="#achievements">Highlights</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+<nav id="nav"><div class="in"><a class="logo" href="#top">MJ<i>.</i></a><button class="mb" id="mb" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button><div class="scroll" id="menu"><a href="#about">About</a><a href="#career">Career</a><a href="#achievements">Highlights</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#cv">CV</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 .hero{background:var(--plum);color:var(--blush2);min-height:100svh;display:flex;align-items:center;padding-top:110px;padding-bottom:clamp(110px,12vw,170px);overflow:hidden}
@@ -363,7 +363,48 @@ nav.solid .scroll a.act{color:var(--rose-ink)}
     <div class="rv" style="--d:.2s"><h3>Languages</h3><div class="lang"><span>English</span><span>Hindi</span><span>Marathi</span><span>Malayalam</span></div></div>
   </div>
 </div>
-<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#3d1a3b" d="M0,50 C240,10 520,80 780,45 C1040,10 1250,75 1440,40 L1440,90 L0,90 Z"/></svg>
+<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#5c2a57" d="M0,50 C240,10 520,80 780,45 C1040,10 1250,75 1440,40 L1440,90 L0,90 Z"/></svg>
+</section>
+
+<style>
+#cv{background:var(--plum2);color:var(--blush2);overflow:hidden}
+#cv .kick{color:var(--rose2)}
+#cv .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:center}
+#cv h2{color:#fff}
+#cv h2 em{color:var(--rose2);font-weight:500}
+#cv p{color:#e9cfe2;max-width:46ch;font-size:18px;margin:18px 0 0}
+.cvmeta{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px;padding:0;list-style:none}
+.cvmeta li{font-size:14.5px;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+#cv .btn.p{background:var(--rose2);border-color:var(--rose2);color:var(--plum)}
+#cv .btn.p:hover{background:var(--blush2);border-color:var(--blush2)}
+#cv .btn svg{transition:transform .3s}
+#cv .btn.p:hover svg{transform:translateY(3px)}
+.sheets{position:relative;height:clamp(380px,40vw,520px);perspective:1200px}
+.sheet{position:absolute;width:min(330px,62%);aspect-ratio:210/297;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(15,0,15,.7);background:#fff;transition:transform .7s cubic-bezier(.2,.8,.2,1);display:block}
+.sheet img{width:100%;height:100%;object-fit:cover;display:block}
+.sheet.s2{left:42%;top:10%;transform:rotate(7deg)}
+.sheet.s1{left:8%;top:0;transform:rotate(-5deg);z-index:1}
+.sheets::before{content:"";position:absolute;width:62%;aspect-ratio:1;border-radius:42% 58% 63% 37%/45% 40% 60% 55%;background:var(--rose);left:22%;top:14%;opacity:.85;animation:morph 14s ease-in-out infinite}
+@media(hover:hover){.sheets:hover .s1{transform:rotate(-8deg) translate(-26px,-10px)}.sheets:hover .s2{transform:rotate(11deg) translate(30px,6px)}.sheet:hover{z-index:2}}
+.badge{position:absolute;z-index:3;right:6%;bottom:6%;width:96px;height:96px;border-radius:50%;background:var(--blush2);color:var(--plum);display:grid;place-items:center;text-align:center;font:600 15px/1.1 Fraunces,serif;animation:spin2 16s linear infinite;box-shadow:0 14px 30px -12px rgba(15,0,15,.6)}
+.badge span{animation:spin2 16s linear infinite reverse;display:block}
+@keyframes spin2{to{transform:rotate(360deg)}}
+.badge::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1.5px dashed var(--rose)}
+@media(max-width:860px){#cv .wrap{grid-template-columns:1fr}.sheets{height:clamp(300px,90vw,420px);order:-1}.cta.cvb{flex-direction:column}.cta.cvb .btn{justify-content:center;white-space:nowrap}}
+</style>
+<section class="band" id="cv"><div class="wrap">
+  <div class="rv"><span class="kick">CV</span><h2>Download my <em>CV</em></h2>
+    <p>The full two-page version of my experience, skills and qualifications, in the same colours as this site.</p>
+    <ul class="cvmeta"><li>PDF · 2 pages</li><li>A4, ready to print</li><li>Updated December 2026</li></ul>
+    <div class="cta cvb"><a class="btn p mag" href="Mary-Julie-Jaison-CV.pdf" download="Mary-Julie-Jaison-CV.pdf">Download CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></a><a class="btn mag" href="Mary-Julie-Jaison-CV.pdf" target="_blank" rel="noopener">View in browser</a></div>
+  </div>
+  <a class="sheets rv" style="--d:.12s" href="Mary-Julie-Jaison-CV.pdf" target="_blank" rel="noopener" aria-label="Open the CV, page previews">
+    <span class="sheet s2"><img src="cv-p2.webp" alt="" loading="lazy" width="640" height="905"></span>
+    <span class="sheet s1"><img src="cv-p1.webp" alt="Preview of the first page of Mary Julie Jaison's CV" loading="lazy" width="640" height="905"></span>
+    <span class="badge" aria-hidden="true"><span>2&#8209;page<br>PDF</span></span>
+  </a>
+</div>
+<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#3d1a3b" d="M0,45 C300,85 560,10 820,45 C1080,80 1260,15 1440,40 L1440,90 L0,90 Z"/></svg>
 </section>
 
 <style>
@@ -471,7 +512,7 @@ const wide=matchMedia('(min-width:900px) and (min-height:700px)');let len=0;
 const setup=()=>{if(wide.matches&&!calm){car.classList.add('h');trk.style.transform='';len=Math.max(0,trk.scrollWidth-innerWidth);car.style.height=innerHeight+len+'px';hint.textContent='Keep scrolling to move through the years.'}else{car.classList.remove('h');car.style.height='';trk.style.transform='';len=0;hint.textContent='Swipe to move through the years.'}};
 
 /* scroll loop */
-const darks=['#top','#career','#skills','#contact'].map(x=>$(x)),nav=$('#nav'),prog=$('#prog'),links=$$('nav .scroll a'),secs=links.map(a=>$(a.getAttribute('href')));let tick=false;
+const darks=['#top','#career','#skills','#cv','#contact'].map(x=>$(x)),nav=$('#nav'),prog=$('#prog'),links=$$('nav .scroll a'),secs=links.map(a=>$(a.getAttribute('href')));let tick=false;
 const onScroll=()=>{tick=false;const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;prog.style.transform=`scaleX(${h>0?y/h:0})`;nav.classList.toggle('solid',y>10);nav.classList.toggle('dk',darks.some(d=>{const q=d.getBoundingClientRect();return q.top<=60&&q.bottom>60}));
  if(len){const r=car.getBoundingClientRect(),p=Math.max(0,Math.min(1,-r.top/len));trk.style.transform=`translate3d(${-p*len}px,0,0)`;pbar.style.setProperty('--p',p.toFixed(3))}
  if(wds.length){const r=say.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.85-r.top)/(innerHeight*.55)));const n=p*wds.length;wds.forEach((w,i)=>w.style.setProperty('--o',Math.max(.22,Math.min(1,n-i+.3)).toFixed(2)))}
